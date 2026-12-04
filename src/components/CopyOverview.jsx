@@ -19,7 +19,7 @@ export default function CopyOverview({ groups, decisions, emptyDecision, onSetSt
             const shown = group.onSelect && index === group.selected;
             return (
               <div key={item.id} className={`copy-row status-${decision.status || 'pending'}`}>
-                <div className="copy-row-text">
+                <div className="copy-row-text" translate="no">
                   <span className="copy-row-number">{index + 1}</span>
                   <p>{item.name}</p>
                   {group.onSelect && (
